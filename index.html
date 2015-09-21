@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>D3 meets DRUG</title>
+  <style>
+    svg {
+      outline: 1px solid #000;
+    }
+  </style>
+</head>
+<body>
+  <svg>
+  </svg>
+
+  <svg>
+    <rect width="250" height="250"></rect>
+  </svg>
+
+  <svg>
+    <rect x="10" y="10" width="25" height="25"></rect>
+  </svg>
+
+  <svg>
+    <rect x="10" y="10" width="25" height="25" stroke="#000" fill="#ff0000"></rect>
+    <rect x="40" y="10" width="25" height="25" stroke="#000" fill="#00ff00"></rect>
+    <rect x="10" y="40" width="25" height="25" stroke="#000" fill="#0000ff"></rect>
+  </svg>
+
+  <svg>
+    <circle r="50"></circle>
+    <circle cx="150" cy="75" r="50" stroke-width="10px" stroke="cyan" fill="none"></circle>
+  </svg>
+
+  <svg>
+    <line x1="10"  y1="10"  x2="100" y2="100" stroke="black" stroke-width="10"></line>
+    <line x1="100" y1="100" x2="190" y2="10"  stroke="black" stroke-width="10"></line>
+  </svg>
+
+  <svg>
+    <path d="M10 50 L100 140 L150 100 L200 130" fill="none" stroke="fuchsia" stroke-width="10"></path>
+  </svg>
+
+  <svg>
+    <path d="M10 50 L100 140 L150 100 L200 90Z" fill="yellow" stroke="orange" stroke-width="10"></path>
+  </svg>
+
+  <svg>
+    <g transform="translate(50,50)">
+      <circle cx="0" cy="0" r="50"></circle>
+    </g>
+  </svg>
+
+
+  <script type="text/javascript" src="build/intro.js"></script>
+</body>
+</html>
